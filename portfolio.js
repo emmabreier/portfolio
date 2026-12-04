@@ -412,8 +412,86 @@ const projects = {
                 <img loading="lazy" decoding="async" src="Images/horizontalwomen.JPG" alt="Fine art photo 5">
             </figure>
         </div>
+
     `
 };
+
+projects["podcast-rebranding"] = `
+    <section class="print-design-section podcast-rebrand" aria-labelledby="podcast-rebranding">
+        <div class="print-design-header">
+            <p class="eyebrow">Podcast Identity</p>
+            <h2 id="podcast-rebranding">Podcast Rebranding</h2>
+        </div>
+
+        <div class="content-pair print-design-layout">
+            <div class="content-photo project-media print-feature">
+                <img loading="lazy" decoding="async" src="OfficialJustTrish.png" alt="Official Just Trish podcast cover artwork">
+            </div>
+
+            <div class="content-type print-design-copy">
+                <p>
+                    A podcast cover rebrand for Just Trish, a show hosted by Trisha Paytas, an internet personality and entertainer.
+                </p>
+            </div>
+        </div>
+
+        <div class="content-pair print-design-layout">
+            <div class="content-photo project-media print-feature">
+                <img loading="lazy" decoding="async" src="Screenshot 2026-12-03 at 10.35.11 PM.png" alt="Podcast rebrand concept for Just Trish">
+            </div>
+
+            <div class="content-type print-design-copy">
+                <h3>About the Podcast</h3>
+                <p>
+                    Trisha Paytas is a well-known internet personality with a larger than life persona. Trisha loves all things pink and bling, and it has become apart of her personal brand. I wanted to create a podcast cover that was more clean, while still reflecting her bright personality.
+                </p>
+            </div>
+        </div>
+
+        <div class="podcast-artwork-development">
+            <div class="print-design-copy podcast-artwork-copy podcast-process-copy">
+                <h3>Process and Type</h3>
+                <p>
+                    I wanted to do something fun and bright with the type, and I experimented with patchwork and mosaic type. I encorporated gems I found a png for, and hand bedazzled the type to achieve a bright, clean, and handmade feel. I decided to pair it with something to tie it physically and add context, and I woud totally see her wearing jeans with her name hand bedazzled on.
+                </p>
+            </div>
+
+            <div class="podcast-artwork-images">
+                <div class="project-media print-feature">
+                    <img loading="lazy" decoding="async" src="trishgrid.png" alt="Rhinestone Just Trish logo and star">
+                </div>
+                <div class="project-media print-feature">
+                    <img loading="lazy" decoding="async" src="trishbedazzle.png" alt="Just Trish podcast artwork shown on listening devices">
+                </div>
+            </div>
+        </div>
+
+        <div class="podcast-artwork-development podcast-final-header">
+            <div class="print-design-copy podcast-artwork-copy">
+                <h3>Final Designs</h3>
+            </div>
+        </div>
+
+        <div class="podcast-rebrand-gallery" aria-label="Final podcast rebrand designs and mockups">
+            <figure class="photo-card">
+                <img loading="lazy" decoding="async" src="OfficialJustTrish.png" alt="Official Just Trish podcast cover artwork">
+            </figure>
+            <figure class="photo-card">
+                <img loading="lazy" decoding="async" src="longwaytrish.png" alt="Longway Trish podcast lettering">
+            </figure>
+            <figure class="photo-card podcast-rebrand-banner">
+                <img loading="lazy" decoding="async" src="podcast.png" alt="Just Trish podcast artwork">
+            </figure>
+        </div>
+
+        <div class="final-reflection podcast-final-reflection">
+            <h3>Final Reflection</h3>
+            <p>
+                This project was a fun challenge to re-design something already in existence, and designing for someone with an iconic and strong look and personality. I rarley have the chance to work in photoshop and to work with pngs, and I learned a lot.
+            </p>
+        </div>
+    </section>
+`;
 
 const laytonProjects = window.portfolioSourceProjects && window.portfolioSourceProjects.layton;
 const strikeProjects = window.portfolioSourceProjects && window.portfolioSourceProjects.strike;

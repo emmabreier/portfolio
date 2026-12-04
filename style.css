@@ -1396,6 +1396,88 @@ h2 {
     display: block;
 }
 
+.podcast-rebrand-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    width: min(100%, 1040px);
+    margin: 56px auto 0;
+    align-items: center;
+}
+
+.podcast-rebrand-gallery .photo-card {
+    width: 100%;
+    max-width: none;
+}
+
+.podcast-rebrand-gallery .photo-card img {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    transform: none;
+}
+
+.podcast-rebrand-gallery .podcast-rebrand-banner {
+    grid-column: 1 / -1;
+}
+
+.podcast-artwork-development {
+    width: min(100%, 1040px);
+    margin: 56px auto 0;
+}
+
+.podcast-artwork-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.podcast-artwork-images .project-media img {
+    width: 100%;
+    max-width: none;
+    max-height: none;
+    height: auto;
+    object-fit: contain;
+}
+
+.podcast-artwork-copy {
+    width: min(100%, 680px);
+    max-width: 680px;
+    min-height: auto;
+    margin: 0 0 24px;
+    padding: 0;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.podcast-artwork-development .podcast-process-copy {
+    width: min(100%, 680px);
+    max-width: 680px;
+    margin-bottom: 24px;
+    padding: 20px 0;
+}
+
+.podcast-artwork-development .podcast-process-copy p {
+    max-width: 680px;
+}
+
+.podcast-final-header + .podcast-rebrand-gallery {
+    margin-top: 0;
+}
+
+.podcast-final-reflection {
+    margin-top: 48px;
+    text-align: center;
+}
+
+.podcast-final-reflection p {
+    width: min(100%, 660px);
+    text-align: center;
+}
+
 .cortona-zine-grid {
     column-count: 2;
 }
@@ -2251,6 +2333,34 @@ body.about-page .about-page-content h1 {
     .photo-grid--small {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 16px;
+    }
+
+    .podcast-rebrand-gallery {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 20px;
+        margin-top: 36px;
+    }
+
+    .podcast-rebrand-gallery .podcast-rebrand-banner {
+        grid-column: auto;
+    }
+
+    .podcast-artwork-images {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 20px;
+        margin-top: 0;
+    }
+
+    .podcast-artwork-development {
+        width: 100%;
+        margin-top: 36px;
+    }
+
+    .podcast-artwork-copy {
+        width: 100%;
+        padding: 24px 0;
     }
 
     .rotation-row {
